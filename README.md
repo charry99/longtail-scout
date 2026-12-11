@@ -84,7 +84,9 @@ Watchlist rules: `move_pct` (±24h move), `price_below`, `price_above`.
 
 ## Demo video
 
-[▶ Watch the 3-minute demo](https://www.youtube.com/watch?v=TODO) — live scan, dashboard walkthrough, and a memo explained end to end. (Video file also in [`demo/`](demo/).)
+A 2-minute captioned walkthrough built from a real live scan (11 Dec 2026):
+[`demo/demo-video.mp4`](demo/demo-video.mp4) — also to be uploaded to YouTube
+for the submission link (upload needs the user's YouTube login).
 
 ## Project structure
 

@@ -1,3 +1,4 @@
 out/state.json
 .env
 __pycache__/
+demo/frames/
